@@ -1,4 +1,4 @@
-from fastapi import FastAPI, HTTPException
+﻿from fastapi import FastAPI, HTTPException
 
 app = FastAPI(title="Café Campus API", version="1.0.0")
 
