@@ -7,7 +7,7 @@ BEBIDAS = [
     {"id": 1, "nombre": "Tinto Campesino", "categoria": "caliente", "precio": 2500},
     {"id": 2, "nombre": "Lulada Udenar", "categoria": "fria", "precio": 4500},
     {"id": 3, "nombre": "Café Latte", "categoria": "caliente", "precio": 5500},
-    {"id": 4, "nombre": "Bebida Error", "categoria": "fria", "precio": -1000},
+    {"id": 4, "nombre": "Bebida Error", "categoria": "fria", "precio": 4000},
 ]
 
 
